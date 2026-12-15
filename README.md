@@ -44,7 +44,7 @@ firewall alert blocking.
   - Kept `pfB_Europe_v4` and `pfB_pfB_Europe_v4_v4` rules positioned above `Default allow LAN to any rule`.
 - Verified `https://192.168.1.1` remains reachable from `192.168.1.100` while unauthorized `LAN subnets` traffic on `TCP/443` hits the block rule below it.
 
-![Final LAN Firewall Rules](screenshots/04-lan-firewall-rules.png)
+![Final LAN Firewall Rules](04-lan-firewall-rules.png)
 
 ---
 
