@@ -27,7 +27,7 @@ Configured DNS-based ad/tracker sinkholing (**DNSBL**), regional IP blocking (**
 - Reloaded pfBlockerNG so DNS resolution enforces sinkholing for blocked domains.
 - Verified via `nslookup` from Kali (`192.168.1.100`) that blocked domains resolve to `10.10.10.1` and appear under **DNSBL Block** in **Firewall > pfBlockerNG > Reports > Alerts**.
 
-![DNSBL Sinkhole nslookup](screenshots/01-dnsbl-nslookup.png)
+![DNSBL Sinkhole nslookup](01-dnsbl-nslookup.png)
 
 ### 2. GeoIP Blocking (`pfB_Europe_v4`) & Alert Verification
 - Configured `pfB_Europe_v4` under **Firewall > pfBlockerNG > IP > IPv4** and checked **Diagnostics > Tables** to confirm active CIDR entries (`2.16.16.0/24`).
