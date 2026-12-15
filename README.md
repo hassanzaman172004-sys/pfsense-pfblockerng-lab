@@ -35,7 +35,7 @@ Configured DNS-based ad/tracker sinkholing (**DNSBL**), regional IP blocking (**
 - Verified the **Block** log entry in **Firewall > pfBlockerNG > Reports > Alerts** for `192.168.1.100` to `2.16.16.0` (`2.16.16.0/24`, GeoIP: `AT`) alongside **DNSBL Block** entries.
 
 ![GeoIP Ping 100% Packet Loss](screenshots02-geoip-ping-block.png)
-![pfBlockerNG Block and DNSBL Alerts](screenshots/03-pfblockerng-alerts.png)
+![pfBlockerNG Block and DNSBL Alerts](Alerts blocking.png)
 
 ### 3. Granular LAN WebGUI Access Control (`TCP/443`)
 - Configured ordered rules on **Firewall > Rules > LAN** and clicked **Apply Changes**:
